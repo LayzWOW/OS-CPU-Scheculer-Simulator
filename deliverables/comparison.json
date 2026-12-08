@@ -1,0 +1,63 @@
+{
+  "seed": 4,
+  "N": 100,
+  "cs": 1,
+  "runs": [
+    {
+      "algorithm": "FCFS",
+      "quantum": null,
+      "file": "workload_seed_4_FCFS.csv",
+      "makespan": 2706.57,
+      "contextSwitches": 99,
+      "totalCSTime": 99,
+      "cpuUtilization": 96.28,
+      "avgTAT": 1285.45,
+      "avgWT": 1259.39,
+      "avgRT": 1259.39,
+      "throughput": 36.9471,
+      "totalBurst": 2606
+    },
+    {
+      "algorithm": "RR (q=3 ms)",
+      "quantum": 3,
+      "file": "workload_seed_4_RR_q3.csv",
+      "makespan": 3531.57,
+      "contextSwitches": 924,
+      "totalCSTime": 924,
+      "cpuUtilization": 73.79,
+      "avgTAT": 2463.2,
+      "avgWT": 2437.14,
+      "avgRT": 195.99,
+      "throughput": 28.316,
+      "totalBurst": 2606
+    },
+    {
+      "algorithm": "RR (q=10 ms)",
+      "quantum": 10,
+      "file": "workload_seed_4_RR_q10.csv",
+      "makespan": 2910.57,
+      "contextSwitches": 303,
+      "totalCSTime": 303,
+      "cpuUtilization": 89.54,
+      "avgTAT": 1926.71,
+      "avgWT": 1900.65,
+      "avgRT": 512.63,
+      "throughput": 34.3575,
+      "totalBurst": 2606
+    },
+    {
+      "algorithm": "RR (q=25 ms)",
+      "quantum": 25,
+      "file": "workload_seed_4_RR_q25.csv",
+      "makespan": 2759.57,
+      "contextSwitches": 152,
+      "totalCSTime": 152,
+      "cpuUtilization": 94.44,
+      "avgTAT": 1678.42,
+      "avgWT": 1652.36,
+      "avgRT": 996.67,
+      "throughput": 36.2375,
+      "totalBurst": 2606
+    }
+  ]
+}
