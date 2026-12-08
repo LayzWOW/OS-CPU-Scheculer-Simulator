@@ -1,5 +1,6 @@
 # Compiled Go binary
 os_project
+os_project-macos-*
 *.exe
 *.dll
 *.so

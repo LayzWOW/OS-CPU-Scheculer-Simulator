@@ -2,11 +2,24 @@
 
 ## 1. Running the Web Application
 
-### Option A: Run the pre-built binary (Linux)
+### Option A: Run the pre-built binary
 From the project root:
-```bash
-./os_project
-```
+- **Linux**:
+  ```bash
+  ./os_project
+  ```
+- **Windows** (PowerShell or Command Prompt):
+  ```powershell
+  .\os_project.exe
+  ```
+- **macOS (Apple Silicon / M1–M4)**:
+  ```bash
+  ./os_project-macos-apple-silicon
+  ```
+- **macOS (Intel)**:
+  ```bash
+  ./os_project-macos-intel
+  ```
 
 ### Option B: Run or build from source (requires Go)
 ```bash
